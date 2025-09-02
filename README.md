@@ -1,18 +1,51 @@
-# Petvio-Project
-Project made for Project Exhibition 1
+Petvio is a web platform catering to all pet needs, providing resources, support, and connections for pet owners and animal lovers. From informative articles to veterinary clinic maps, Petvio helps create a safe and informed community for pets.
+
+🚀 Features
+
+📖 Articles Section – 50+ pet care suggestions, tips, and guides
+
+📍 Vet Clinics Map – Google Maps integration showing veterinary clinics across India
+
+🐶 NGO Directory – Contact details of NGOs for reporting animal-related issues
+
+🎥 Video Section – Educational and engaging videos for pet care
+
+💡 Nearby Vet Connect – Map API integration to connect with local veterinarians
+
+🛠️ Tech Stack
+
+Frontend: HTML, CSS, JavaScript, React.js
+
+Backend: Node.js, Express.js (if used)
+
+Database: MySQL
+
+Cloud & APIs: Google Cloud, Maps API integration
+
+📂 Project Structure
+Petvio/
+│── public/            # Static files
+│── src/               # Main source code
+│   ├── components/    # Reusable UI components
+│   ├── pages/         # Page-level components
+│   ├── assets/        # Images, icons, styles
+│   └── App.js         # Main app file
+│── package.json       # Dependencies and scripts
+│── README.md          # Project documentation
+
+⚙️ Installation & Setup
+
+Clone the repository:
+
+git clone https://github.com/jyotisikha-maharana/Petvio.git
+cd Petvio
 
 
------------------------------------------
+Install dependencies:
 
-To make sure it runs properly, follow to following procedure:
+npm install
 
-Clone this repository
 
-1. Make sure you have NodeJS installed on your system
-2. Make sure vite is working properly
-3. Open the folder using VSCode
-4. Open the terminal
-5. Type "npm install" and click enter
-6. Type "npm run dev" and click enter
-7. Now open the local host link using ctrl+click on the link
-8. The project will now be displayed as a website on the local server of your system.
+Run the project:
+
+npm start
